@@ -1,0 +1,9 @@
+{
+  "name": "multi-edit",
+  "dependencies": {
+    "diff": "^8.0.4"
+  },
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  }
+}
